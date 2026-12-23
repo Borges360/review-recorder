@@ -19,8 +19,7 @@
     "recover-transcript": "npm run recover-transcript --workspace=server",
     "start": "npm run start --workspace=server",
     "lint": "eslint .",
-    "format": "prettier --write .",
-    "postinstall": "node scripts/patch-inteiro-bin.mjs"
+    "format": "prettier --write ."
   },
   "engines": {
     "node": ">=24.0.0"
@@ -34,9 +33,17 @@
     "typescript-eslint": "^8.33.1"
   },
   "dependencies": {
-    "@inteiro/agent-core": "file:vendor/inteiro/inteiro-agent-core-1.0.0.tgz",
-    "@inteiro/cli": "file:vendor/inteiro/inteiro-cli-1.0.0.tgz",
-    "@inteiro/design-system": "file:vendor/inteiro/inteiro-design-system-1.0.0.tgz",
-    "@inteiro/tokens": "file:vendor/inteiro/inteiro-tokens-1.0.0.tgz"
+    "@inteiro/agent-core": "file:vendor/inteiro/inteiro-agent-core-2.0.1.tgz",
+    "@inteiro/cli": "file:vendor/inteiro/inteiro-cli-2.0.1.tgz",
+    "@inteiro/composition": "file:vendor/inteiro/inteiro-composition-2.0.1.tgz",
+    "@inteiro/contracts": "file:vendor/inteiro/inteiro-contracts-2.0.1.tgz",
+    "@inteiro/design-system": "file:vendor/inteiro/inteiro-design-system-2.0.1.tgz",
+    "@inteiro/evaluation": "file:vendor/inteiro/inteiro-evaluation-2.0.1.tgz",
+    "@inteiro/lint": "file:vendor/inteiro/inteiro-lint-2.0.1.tgz",
+    "@inteiro/motion": "file:vendor/inteiro/inteiro-motion-2.0.1.tgz",
+    "@inteiro/pi-theme": "file:vendor/inteiro/inteiro-pi-theme-2.0.1.tgz",
+    "@inteiro/terminal": "file:vendor/inteiro/inteiro-terminal-2.0.1.tgz",
+    "@inteiro/tokens": "file:vendor/inteiro/inteiro-tokens-2.0.1.tgz",
+    "@inteiro/visual": "file:vendor/inteiro/inteiro-visual-2.0.1.tgz"
   }
 }
