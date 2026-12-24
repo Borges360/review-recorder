@@ -382,6 +382,10 @@ label {
   margin-bottom: 18px;
 }
 
+.admin-task .admin-row {
+  margin-top: 6px;
+}
+
 .admin-status.ok {
   color: var(--in-color-status-success);
   margin-left: 8px;
