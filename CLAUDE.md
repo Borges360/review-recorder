@@ -2,6 +2,6 @@
 
 Siga as instruções em [AGENTS.md](./AGENTS.md).
 
-Skills do projeto: `.cursor/skills/` (mesmo conteúdo aplicável aqui).
+Skills do projeto: `.claude/skills/`.
 
 Git Flow: [docs/GITFLOW.md](./docs/GITFLOW.md)

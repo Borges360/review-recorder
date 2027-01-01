@@ -106,7 +106,7 @@ Validação manual do roteiro da seção 60: ver [docs/MVP_VALIDATION.md](docs/M
 
 - [CONTRIBUTING.md](CONTRIBUTING.md) — fluxo de contribuição
 - [docs/GITFLOW.md](docs/GITFLOW.md) — Git Flow (`main`, `develop`, `feature/*`, `release/*`, `hotfix/*`)
-- [AGENTS.md](AGENTS.md) — guia para agentes de IA (Cursor, Claude, Codex, etc.)
+- [AGENTS.md](AGENTS.md) — guia para agentes de IA (Claude Code e Pi)
 
 Branches de feature partem de `develop`. Setup do Git Flow:
 

@@ -1,6 +1,6 @@
 # AGENTS.md — Guia para agentes de IA
 
-> Instruções **agnósticas de ferramenta** (Cursor, Claude Code, Codex, Copilot, etc.).
+> Instruções **agnósticas de ferramenta** (Claude Code e Pi).
 > Leia este arquivo antes de modificar o repositório.
 
 ## Projeto
@@ -79,7 +79,7 @@ Branch principal de integração: `develop`. Produção: `main`.
 | Prefixo | Uso | Base | Merge em |
 |---------|-----|------|----------|
 | `feature/*` | nova funcionalidade | `develop` | `develop` |
-| `release/*` | preparar versão | `develop` | `main` + `develop` |
+| `release/*` | preparar versão (criada pela automação) | `main` | `main`; volta à `develop` por `retorno/*` |
 | `hotfix/*` | correção urgente em prod | `main` | `main` + `develop` |
 
 Commits: [Conventional Commits](https://www.conventionalcommits.org/) — `feat:`, `fix:`, `docs:`, `test:`, `chore:`.
@@ -88,7 +88,7 @@ Detalhes: [docs/GITFLOW.md](docs/GITFLOW.md) e [CONTRIBUTING.md](CONTRIBUTING.md
 
 ## Skills do projeto
 
-Skills em `.cursor/skills/` (Cursor) ou equivalente na sua ferramenta:
+Skills em `.agents/skills/` (Pi) e `.claude/skills/` (Claude Code), com o mesmo conteúdo:
 
 | Skill | Quando usar |
 |-------|-------------|
@@ -100,9 +100,9 @@ Skills em `.cursor/skills/` (Cursor) ou equivalente na sua ferramenta:
 | `qa-automation-testing` | planejamento de testes e cobertura |
 | `qa-correcao-testes-segura` | corrigir testes sem bypass |
 
-## Agents (Cursor)
+## Agents
 
-Agents em `.cursor/agents/` — escalonar só para tarefas complexas:
+Agents em `.claude/agents/` — escalonar só para tarefas complexas:
 
 | Agent | Quando usar |
 |-------|-------------|
@@ -111,13 +111,12 @@ Agents em `.cursor/agents/` — escalonar só para tarefas complexas:
 | `browser-automation` | Playwright, HUD, captura de eventos |
 | `qa-test-fixer` | testes quebrados, regressão |
 
-## Rules e playbooks (Cursor)
+## Rules e playbooks
 
 | Tipo | Caminho |
 |------|---------|
-| Rules | `.cursor/rules/` — router em `07-workflow-router` |
-| Playbooks | `.cursor/playbooks/` — índice em `playbooks-operacionais-review-recorder.md` |
-| Auditoria | `.cursor/AUDITORIA-AGENTS-RULES-SKILLS.md` |
+| Rules | `.agents/rules/` — router em `07-workflow-router` |
+| Playbooks | `.agents/playbooks/` — índice em `playbooks-operacionais-review-recorder.md` |
 
 Rules por contexto: `10-server-fastify`, `20-ui-react`, `30-playwright-browser`, `40-session-timeline`, `50-voice-transcription`, `60-qa-testing`.
 
