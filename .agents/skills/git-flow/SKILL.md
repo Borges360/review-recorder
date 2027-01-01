@@ -36,20 +36,13 @@ chore(release): bump to 1.2.0
 
 ## Release
 
-```bash
-git checkout -b release/1.2.0 develop
-# bump version in package.json files, changelog
-git checkout main && git merge --no-ff release/1.2.0
-git tag -a v1.2.0 -m "v1.2.0"
-git checkout develop && git merge --no-ff release/1.2.0
-```
+A automação cria `release/X.Y.Z` igual à `main` e abre o PR `develop` → release. Depois do merge, grava versão e changelog e abre o PR para `main`; a tag nasce lá. Não crie branch de release, versão nem tag à mão. Correção em validação: `ajuste/<nome>` a partir da release, com PR para ela.
 
 ## Hotfix
 
 ```bash
-git checkout -b hotfix/descricao main
-# fix...
-# merge → main (tag) + develop
+git checkout -b hotfix/descricao origin/main
+# fix, commit, push: a automação grava a versão e abre o PR → main
 ```
 
 ## Regras

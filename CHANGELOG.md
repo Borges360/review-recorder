@@ -2,10 +2,15 @@
 
 ## Não lançado
 
+### Mudanças de negócio
+
+- Lançar versão passa a ter aprovação: um pedido de integração leva a `develop` para a release antes de a versão existir, e a versão publicada sai sempre da `main`.
+
 ### Mudanças técnicas
 
 - Regras, playbooks, skills e personas dos agentes saíram da pasta do Cursor e passaram para as do Claude Code e do Pi; a configuração do Cursor e do Codex foi removida.
 - GitHub Actions passa a cuidar do pull request automático, da versão e da verificação de segredos; as demais checagens ficam nos hooks locais.
+- Automação de versão no GitHub Actions passa ao fluxo com aprovação, com fechamento automático do changelog e branches `ajuste/` e `retorno/`.
 
 ## 1.2.1 — 2026-12-24
 
