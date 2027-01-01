@@ -54,8 +54,8 @@ Corpo opcional com contexto.
 
 ## Agentes de IA
 
-Se usar Cursor, Claude Code, Codex ou similar:
+Se usar Claude Code, Pi ou similar:
 
 - Siga [AGENTS.md](AGENTS.md)
-- Skills do projeto em `.cursor/skills/`
+- Skills do projeto em `.claude/skills/` (Claude Code) e `.agents/skills/` (Pi)
 - Não commite `.env`, `sessions/` ou `data/`
