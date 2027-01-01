@@ -24,7 +24,9 @@ develop ──●──●──●──●──●──●── feature/* �
 | Padrão | Criada de | Merge em | Exemplo |
 |--------|-----------|----------|---------|
 | `feature/<nome>` | `develop` | `develop` | `feature/voice-offline-mode` |
-| `release/<versão>` | `develop` | `main` + `develop` | `release/1.1.0` |
+| `release/<versão>` | `main` (recebe a `develop` por PR) | `main` | `release/1.1.0` |
+| `ajuste/<nome>` | release aberta | release | `ajuste/filtro` |
+| `retorno/v<versão>` | tag na `main` | `develop` | `retorno/v1.1.0` |
 | `hotfix/<nome>` | `main` | `main` + `develop` | `hotfix/transcriber-crash` |
 
 ## Fluxos
@@ -44,39 +46,20 @@ git push -u origin feature/minha-feature
 
 ### Release
 
-```bash
-git checkout develop
-git pull origin develop
-git checkout -b release/1.2.0
+Feita pela automação (`gitflow-release`); não crie a branch, a versão nem a tag à mão.
 
-# bump version, changelog, fixes finais
-git commit -m "chore(release): prepare 1.2.0"
-
-git checkout main
-git merge --no-ff release/1.2.0
-git tag -a v1.2.0 -m "v1.2.0"
-git checkout develop
-git merge --no-ff release/1.2.0
-git branch -d release/1.2.0
-git push origin main develop --tags
-```
+1. Merge na `develop` com `feat`, `fix` ou `perf` cria `release/X.Y.Z` igual à `main` e abre o PR `develop` → `release/X.Y.Z`.
+2. Aprovar esse PR é a decisão de lançar: a automação grava a versão, fecha o changelog e abre o PR para `main`.
+3. Correção durante a validação: `ajuste/<nome>` a partir da release, com PR para ela.
+4. O merge na `main` cria a tag `vX.Y.Z` e o PR `retorno/vX.Y.Z` → `develop`. Use merge commit e não apague a `develop`.
 
 ### Hotfix
 
 ```bash
-git checkout main
-git pull origin main
-git checkout -b hotfix/critical-fix
-
+git checkout -b hotfix/critical-fix origin/main
 # ... fix ...
-
-git checkout main
-git merge --no-ff hotfix/critical-fix
-git tag -a v1.2.1 -m "v1.2.1"
-git checkout develop
-git merge --no-ff hotfix/critical-fix
-git branch -d hotfix/critical-fix
-git push origin main develop --tags
+git push -u origin hotfix/critical-fix
+# A automação grava a versão e abre o PR → main; depois do merge, cria a tag e o retorno
 ```
 
 ## Commits

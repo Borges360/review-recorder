@@ -79,7 +79,7 @@ Branch principal de integração: `develop`. Produção: `main`.
 | Prefixo | Uso | Base | Merge em |
 |---------|-----|------|----------|
 | `feature/*` | nova funcionalidade | `develop` | `develop` |
-| `release/*` | preparar versão | `develop` | `main` + `develop` |
+| `release/*` | preparar versão (criada pela automação) | `main` | `main`; volta à `develop` por `retorno/*` |
 | `hotfix/*` | correção urgente em prod | `main` | `main` + `develop` |
 
 Commits: [Conventional Commits](https://www.conventionalcommits.org/) — `feat:`, `fix:`, `docs:`, `test:`, `chore:`.
