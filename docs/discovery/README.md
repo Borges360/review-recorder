@@ -1,6 +1,6 @@
 # Discovery
 
-Documentos de discovery/PRD produzidos pelo playbook `.cursor/playbooks/playbook-discovery.md`.
+Documentos de discovery/PRD produzidos pelo playbook `.agents/playbooks/playbook-discovery.md`.
 
 ## Convenção de nomes
 

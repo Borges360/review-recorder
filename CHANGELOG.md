@@ -4,6 +4,7 @@
 
 ### Mudanças técnicas
 
+- Regras, playbooks, skills e personas dos agentes saíram da pasta do Cursor e passaram para as do Claude Code e do Pi; a configuração do Cursor e do Codex foi removida.
 - GitHub Actions passa a cuidar do pull request automático, da versão e da verificação de segredos; as demais checagens ficam nos hooks locais.
 
 ## 1.2.1 — 2026-12-24
