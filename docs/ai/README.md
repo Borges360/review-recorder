@@ -11,26 +11,23 @@ Este diretório complementa [AGENTS.md](../AGENTS.md) com detalhes sobre como di
 | [docs/GITFLOW.md](../GITFLOW.md) | Branches e releases |
 | [docs/MVP_VALIDATION.md](../MVP_VALIDATION.md) | Critérios de aceite do MVP |
 
-## Cursor
+## Estrutura
 
 | Caminho | Propósito |
 |---------|-----------|
-| `.cursor/rules/` | Regras persistentes por escopo (router: `07-workflow-router`) |
-| `.cursor/skills/` | Workflows especializados |
-| `.cursor/agents/` | Personas para tarefas complexas |
-| `.cursor/playbooks/` | Fluxos operacionais por tipo de tarefa |
-| `.cursor/AUDITORIA-*.md` | Matriz rules × skills × agents |
+| `.agents/rules/` | Regras persistentes por escopo (router: `07-workflow-router`) |
+| `.agents/skills/` e `.claude/skills/` | Workflows especializados (Pi e Claude Code) |
+| `.claude/agents/` | Personas para tarefas complexas |
+| `.agents/playbooks/` | Fluxos operacionais por tipo de tarefa |
 
-Índice de playbooks: `.cursor/playbooks/playbooks-operacionais-review-recorder.md`
+Índice de playbooks: `.agents/playbooks/playbooks-operacionais-review-recorder.md`
 
 ## Outras ferramentas
 
 | Ferramenta | Como usar AGENTS.md |
 |------------|---------------------|
 | **Claude Code** | `CLAUDE.md` referencia `AGENTS.md` |
-| **OpenAI Codex** | Apontar `AGENTS.md` nas instruções do projeto |
-| **GitHub Copilot** | Copilot lê `AGENTS.md` automaticamente em repos compatíveis |
-| **Windsurf / Continue** | Adicionar `AGENTS.md` como context file |
+| **Pi** | Lê `AGENTS.md` e `.agents/skills/` |
 
 ## Skills disponíveis
 
